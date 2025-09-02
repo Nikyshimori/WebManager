@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gerenciador de Stock</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+<div class="container">
+  <h2>📦 Gerenciador de Stock</h2>
+  <input type="text" id="search" placeholder="Procurar...">
+
+  <div>
+    <input type="text" id="newName" placeholder="Nome">
+    <input type="number" id="newStock" placeholder="Stock" min="0">
+    <input type="text" id="newLocation" placeholder="Localização">
+    <button id="addBtn">Adicionar Item</button>
+    <button id="importExcelBtn">Importar Excell</button>
+    <button id="showLowStockBtn">Mostrar stock em baixo</button>
+    <button id="clearDBBtn">Apagar BD</button>
+    <h3>📋 Listagem</h3>
+  </div>
+
+  <div id="items"></div>
+</div>
+
+<div id="lowStockModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3>Stocks em baixo</h3>
+      <button class="close" id="closeLowStockBtn">×</button>
+    </div>
+    <div id="lowStockList"></div>
+  </div>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

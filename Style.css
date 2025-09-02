@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.item {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 5px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 1.1em;
+}
+
+.stock-low {
+  background-color: #ffdddd;
+}
+
+.dropdown-content {
+  display: none;
+  margin-top: 10px;
+}
+
+.dropdown-content.show {
+  display: block;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.controls input[type="number"] {
+  padding: 4px;
+  width: 60px;
+}
+
+.controls button {
+  padding: 4px;
+  width: 40px; /* same width for + and - */
+  height: 30px; /* same height */
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.spacing-row {
+  height: 10px; /* empty space before location */
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 4px;
+}
+
+button {
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+#search {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+
+.delete-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* Low stock popup styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 60%;
+  max-height: 70%;
+  overflow-y: auto;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.close {
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  background: none;
+}
+
+.low-item {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 5px 0;
+}
