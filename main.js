@@ -106,7 +106,7 @@ function renderItems() {
     const locDiv = document.createElement("div");
     locDiv.className = "row";
     const locLabel = document.createElement("label");
-    locLabel.textContent = "Location:";
+    locLabel.textContent = "Localização:";
     const locInput = document.createElement("input");
     locInput.type = "text";
     locInput.value = item.location || "";
@@ -306,3 +306,4 @@ document.getElementById("search").addEventListener("input", loadItems);
 
 // Initial load
 loadItems();
+
